@@ -1,0 +1,117 @@
+{
+  "version": "0.6.1",
+  "rust": "rustc 1.89.0 (29483883e 2025-08-04)",
+  "focus_sha256": "25028c1f9faf765ccab4076716b5e8a8e756cd7662babd2bc078951982df5ce4",
+  "threads": 1,
+  "plans": {
+    "main": {
+      "steps": 323,
+      "arena_f32": 197384,
+      "state_f32": 126848
+    },
+    "split": {
+      "steps": 534,
+      "arena_f32": 750040,
+      "state_f32": 275712
+    },
+    "sample": {
+      "steps": 362,
+      "arena_f32": 351712,
+      "state_f32": 194560
+    }
+  },
+  "split": {
+    "frames": 250,
+    "direct_ms": [
+      5.6308256,
+      6.3937624,
+      12.35507
+    ],
+    "count": {
+      "linear": 64,
+      "reduce": 19,
+      "unary": 28,
+      "binary": 83,
+      "layer_norm": 29,
+      "copy": 173,
+      "rfft": 1,
+      "conv": 66,
+      "gru": 60,
+      "matmul": 6,
+      "softmax": 3,
+      "irfft": 2
+    },
+    "instrumented_ms": 6.608062,
+    "share_pct": {
+      "conv": 39.572,
+      "gru": 28.25,
+      "matmul": 10.751,
+      "linear": 10.209,
+      "copy": 4.37,
+      "binary": 2.517,
+      "softmax": 1.786,
+      "layer_norm": 1.578,
+      "unary": 0.489,
+      "reduce": 0.206,
+      "irfft": 0.177,
+      "rfft": 0.095
+    },
+    "top10_pct": {
+      "434-conv": 3.252,
+      "450-conv": 3.223,
+      "466-conv": 3.202,
+      "476-conv": 2.654,
+      "353-matmul": 1.86,
+      "381-matmul": 1.844,
+      "149-conv": 1.826,
+      "405-matmul": 1.797,
+      "356-matmul": 1.767,
+      "384-matmul": 1.751
+    }
+  },
+  "main": {
+    "frames": 250,
+    "direct_ms": [
+      1.9779103999999998,
+      1.8686088,
+      1.7380892
+    ],
+    "count": {
+      "linear": 43,
+      "reduce": 13,
+      "unary": 19,
+      "binary": 56,
+      "layer_norm": 20,
+      "copy": 90,
+      "rfft": 1,
+      "conv": 44,
+      "gru": 36,
+      "irfft": 1
+    },
+    "instrumented_ms": 1.8579814666666665,
+    "share_pct": {
+      "conv": 44.564,
+      "gru": 31.781,
+      "linear": 11.881,
+      "binary": 4.064,
+      "copy": 3.718,
+      "layer_norm": 2.127,
+      "unary": 0.917,
+      "reduce": 0.348,
+      "rfft": 0.302,
+      "irfft": 0.299
+    },
+    "top10_pct": {
+      "149-conv": 5.952,
+      "39-conv": 3.308,
+      "86-gru": 3.005,
+      "87-gru": 2.982,
+      "105-gru": 2.981,
+      "106-gru": 2.969,
+      "150-conv": 2.517,
+      "38-conv": 2.317,
+      "116-conv": 2.288,
+      "127-conv": 2.243
+    }
+  }
+}

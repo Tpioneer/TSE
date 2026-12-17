@@ -1,0 +1,16 @@
+{"config": {"seed": 20261217, "hops": 32, "warmup": 4, "batch": 2, "grad_tail": 185, "world_size": 2, "absent": 0.2, "lr": 1e-05, "backend": "gloo"}, "start": 0, "gpu": "NVIDIA RTX PRO 5000 Blackwell"}
+{"step": 0, "val_loss": 0.7260047197341919}
+{"step": 1, "loss": 0.33200788497924805, "grad_norm": 7.887208938598633, "grad_after_clip": {"w602": 0.03744900971651077, "w434": 0.021114641800522804, "w586": 0.029945023357868195}, "updated_max_abs": 1.0013580322265625e-05, "replica_max_abs": 0.0, "grad_tensors": 592, "peak_mib": 1853.5, "seconds": 10.629}
+{"step": 2, "loss": 0.4940585792064667, "grad_norm": 21.221059799194336, "grad_after_clip": {"w602": 0.022572357207536697, "w434": 0.012953067198395729, "w586": 0.012249954976141453}, "updated_max_abs": 1.0013580322265625e-05, "replica_max_abs": 0.0, "grad_tensors": 592, "peak_mib": 1871.1, "seconds": 7.323}
+{"step": 2, "val_loss": 0.7204103469848633}
+{"config": {"seed": 20261217, "hops": 32, "warmup": 4, "batch": 2, "grad_tail": 185, "world_size": 2, "absent": 0.2, "lr": 1e-05, "backend": "gloo"}, "start": 2, "gpu": "NVIDIA RTX PRO 5000 Blackwell"}
+{"step": 2, "val_loss": 0.7204103469848633}
+{"step": 3, "loss": 0.4960092306137085, "grad_norm": 15.319015502929688, "grad_after_clip": {"w602": 0.11262646317481995, "w434": 0.07957015186548233, "w586": 0.027604732662439346}, "updated_max_abs": 1.0032206773757935e-05, "replica_max_abs": 0.0, "grad_tensors": 592, "peak_mib": 1870.1, "seconds": 6.874}
+{"step": 4, "loss": 0.3643801808357239, "grad_norm": 24.59170913696289, "grad_after_clip": {"w602": 0.16181178390979767, "w434": 0.06166335940361023, "w586": 0.00970367155969143}, "updated_max_abs": 1.0058283805847168e-05, "replica_max_abs": 0.0, "grad_tensors": 592, "peak_mib": 1871.1, "seconds": 7.32}
+{"step": 5, "loss": 1.0371506214141846, "grad_norm": 467.1631164550781, "grad_after_clip": {"w602": 0.005837523844093084, "w434": 0.003455093828961253, "w586": 0.0007117405766621232}, "updated_max_abs": 9.488314390182495e-06, "replica_max_abs": 0.0, "grad_tensors": 592, "peak_mib": 1871.1, "seconds": 7.503}
+{"step": 5, "val_loss": 0.7120689153671265}
+{"config": {"seed": 20261217, "hops": 32, "warmup": 4, "batch": 2, "grad_tail": 185, "world_size": 2, "absent": 0.2, "lr": 1e-05, "backend": "gloo"}, "start": 5, "gpu": "NVIDIA RTX PRO 5000 Blackwell"}
+{"step": 5, "val_loss": 0.7120689153671265}
+{"step": 6, "loss": 0.308575302362442, "grad_norm": 24.926973342895508, "grad_after_clip": {"w602": 0.01171091478317976, "w434": 0.007109044585376978, "w586": 0.00610817177221179}, "updated_max_abs": 8.910894393920898e-06, "replica_max_abs": 0.0, "grad_tensors": 592, "peak_mib": 1870.1, "seconds": 6.825}
+{"step": 7, "loss": 0.5842558145523071, "grad_norm": 22.259737014770508, "grad_after_clip": {"w602": 0.07660726457834244, "w434": 0.043526243418455124, "w586": 0.02251049131155014}, "updated_max_abs": 9.238719940185547e-06, "replica_max_abs": 0.0, "grad_tensors": 592, "peak_mib": 1871.4, "seconds": 7.143}
+{"step": 7, "val_loss": 0.707284688949585}

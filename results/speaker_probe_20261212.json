@@ -1,0 +1,1069 @@
+{
+  "samples": 51200,
+  "sr": 16000,
+  "sir_db": 0,
+  "focus": {
+    "summary": {
+      "si_sdr_db": {
+        "median": 7.72246271652198,
+        "muted": 0
+      },
+      "improvement_db": {
+        "median": 7.731636855367402,
+        "muted": 0,
+        "mean": 6.333825258671518
+      },
+      "solo_db": {
+        "median": -0.09421163704246283,
+        "muted": 0
+      },
+      "absent_db": {
+        "median": -42.224369049072266,
+        "muted": 0
+      },
+      "nonpositive_or_muted": 1,
+      "absent_louder_than_minus_10": 4,
+      "solo_below_minus_6": 0
+    },
+    "trials": [
+      {
+        "enroll": "LibriSpeech/dev-clean-2/174/168635/174-168635-0002.flac",
+        "target": "LibriSpeech/dev-clean-2/174/168635/174-168635-0000.flac",
+        "interferer": "LibriSpeech/dev-clean-2/1988/147956/1988-147956-0001.flac",
+        "input_db": 0.1766603448111931,
+        "si_sdr_db": 8.596472852666922,
+        "improvement_db": 8.41981250785573,
+        "solo_db": -0.08457711897790432,
+        "absent_db": -33.09267520904541
+      },
+      {
+        "enroll": "LibriSpeech/dev-clean-2/1988/147956/1988-147956-0000.flac",
+        "target": "LibriSpeech/dev-clean-2/1988/147956/1988-147956-0001.flac",
+        "interferer": "LibriSpeech/dev-clean-2/174/168635/174-168635-0000.flac",
+        "input_db": -0.08863877492784512,
+        "si_sdr_db": 9.156456065348053,
+        "improvement_db": 9.245094840275899,
+        "solo_db": -0.20460762083530426,
+        "absent_db": -32.83214092254639
+      },
+      {
+        "enroll": "LibriSpeech/dev-clean-2/1993/147964/1993-147964-0000.flac",
+        "target": "LibriSpeech/dev-clean-2/1993/147964/1993-147964-0001.flac",
+        "interferer": "LibriSpeech/dev-clean-2/2035/147960/2035-147960-0001.flac",
+        "input_db": 0.06331305536742964,
+        "si_sdr_db": 4.386963328537501,
+        "improvement_db": 4.323650273170071,
+        "solo_db": -0.07313879206776619,
+        "absent_db": -0.09871584363281727
+      },
+      {
+        "enroll": "LibriSpeech/dev-clean-2/2035/147960/2035-147960-0000.flac",
+        "target": "LibriSpeech/dev-clean-2/2035/147960/2035-147960-0001.flac",
+        "interferer": "LibriSpeech/dev-clean-2/1993/147964/1993-147964-0001.flac",
+        "input_db": 0.06332903839543955,
+        "si_sdr_db": 1.420459876492142,
+        "improvement_db": 1.3571308380967024,
+        "solo_db": -0.09705450385808945,
+        "absent_db": -0.352083295583725
+      },
+      {
+        "enroll": "LibriSpeech/dev-clean-2/2412/153948/2412-153948-0000.flac",
+        "target": "LibriSpeech/dev-clean-2/2412/153948/2412-153948-0001.flac",
+        "interferer": "LibriSpeech/dev-clean-2/2428/83699/2428-83699-0002.flac",
+        "input_db": 0.027274685178044565,
+        "si_sdr_db": 10.624322289574975,
+        "improvement_db": 10.59704760439693,
+        "solo_db": -0.08434970863163471,
+        "absent_db": -78.09621334075928
+      },
+      {
+        "enroll": "LibriSpeech/dev-clean-2/2428/83699/2428-83699-0000.flac",
+        "target": "LibriSpeech/dev-clean-2/2428/83699/2428-83699-0002.flac",
+        "interferer": "LibriSpeech/dev-clean-2/2412/153948/2412-153948-0001.flac",
+        "input_db": 0.027293603543863725,
+        "si_sdr_db": 10.282710603063762,
+        "improvement_db": 10.255416999519898,
+        "solo_db": -0.044047231785953045,
+        "absent_db": -70.81177234649658
+      },
+      {
+        "enroll": "LibriSpeech/dev-clean-2/251/118436/251-118436-0000.flac",
+        "target": "LibriSpeech/dev-clean-2/251/118436/251-118436-0001.flac",
+        "interferer": "LibriSpeech/dev-clean-2/2803/154320/2803-154320-0001.flac",
+        "input_db": 0.19017334932760366,
+        "si_sdr_db": -3.485022489523752,
+        "improvement_db": -3.675195838851356,
+        "solo_db": -0.06328457966446877,
+        "absent_db": -20.72645902633667
+      },
+      {
+        "enroll": "LibriSpeech/dev-clean-2/2803/154320/2803-154320-0000.flac",
+        "target": "LibriSpeech/dev-clean-2/2803/154320/2803-154320-0001.flac",
+        "interferer": "LibriSpeech/dev-clean-2/251/118436/251-118436-0001.flac",
+        "input_db": 0.19017236458076692,
+        "si_sdr_db": 6.830717547509867,
+        "improvement_db": 6.6405451829291,
+        "solo_db": -0.09414517320692539,
+        "absent_db": -14.328798055648804
+      },
+      {
+        "enroll": "LibriSpeech/dev-clean-2/3000/15664/3000-15664-0001.flac",
+        "target": "LibriSpeech/dev-clean-2/3000/15664/3000-15664-0002.flac",
+        "interferer": "LibriSpeech/dev-clean-2/3536/23268/3536-23268-0001.flac",
+        "input_db": -0.01650648891746346,
+        "si_sdr_db": 8.40475973321792,
+        "improvement_db": 8.421266222135383,
+        "solo_db": -0.13358086347579956,
+        "absent_db": -71.96264266967773
+      },
+      {
+        "enroll": "LibriSpeech/dev-clean-2/3536/23268/3536-23268-0000.flac",
+        "target": "LibriSpeech/dev-clean-2/3536/23268/3536-23268-0001.flac",
+        "interferer": "LibriSpeech/dev-clean-2/3000/15664/3000-15664-0002.flac",
+        "input_db": -0.016529533041986157,
+        "si_sdr_db": 10.012606098217143,
+        "improvement_db": 10.029135631259129,
+        "solo_db": -0.2548757754266262,
+        "absent_db": -40.03992557525635
+      },
+      {
+        "enroll": "LibriSpeech/dev-clean-2/3576/138058/3576-138058-0000.flac",
+        "target": "LibriSpeech/dev-clean-2/3576/138058/3576-138058-0001.flac",
+        "interferer": "LibriSpeech/dev-clean-2/3752/4944/3752-4944-0000.flac",
+        "input_db": -0.18563340932596906,
+        "si_sdr_db": 2.9617064934318984,
+        "improvement_db": 3.1473399027578672,
+        "solo_db": -0.30802754685282707,
+        "absent_db": -47.615013122558594
+      },
+      {
+        "enroll": "LibriSpeech/dev-clean-2/3752/4944/3752-4944-0012.flac",
+        "target": "LibriSpeech/dev-clean-2/3752/4944/3752-4944-0000.flac",
+        "interferer": "LibriSpeech/dev-clean-2/3576/138058/3576-138058-0001.flac",
+        "input_db": -0.18561187499890824,
+        "si_sdr_db": 0.06781588086558608,
+        "improvement_db": 0.25342775586449434,
+        "solo_db": -0.043389531783759594,
+        "absent_db": -0.4151344299316406
+      },
+      {
+        "enroll": "LibriSpeech/dev-clean-2/5338/24640/5338-24640-0001.flac",
+        "target": "LibriSpeech/dev-clean-2/5338/24640/5338-24640-0000.flac",
+        "interferer": "LibriSpeech/dev-clean-2/5694/64038/5694-64038-0001.flac",
+        "input_db": -0.05902501401932193,
+        "si_sdr_db": 8.499488751245499,
+        "improvement_db": 8.558513765264822,
+        "solo_db": -0.11680222116410732,
+        "absent_db": -50.799241065979004
+      },
+      {
+        "enroll": "LibriSpeech/dev-clean-2/5694/64038/5694-64038-0002.flac",
+        "target": "LibriSpeech/dev-clean-2/5694/64038/5694-64038-0001.flac",
+        "interferer": "LibriSpeech/dev-clean-2/5338/24640/5338-24640-0000.flac",
+        "input_db": -0.05902239835988501,
+        "si_sdr_db": 1.95012737145395,
+        "improvement_db": 2.009149769813835,
+        "solo_db": -0.023547220043838024,
+        "absent_db": -44.408812522888184
+      },
+      {
+        "enroll": "LibriSpeech/dev-clean-2/5895/34615/5895-34615-0002.flac",
+        "target": "LibriSpeech/dev-clean-2/5895/34615/5895-34615-0000.flac",
+        "interferer": "LibriSpeech/dev-clean-2/6241/61943/6241-61943-0001.flac",
+        "input_db": -0.0032747110935512393,
+        "si_sdr_db": 6.22943744833346,
+        "improvement_db": 6.232712159427011,
+        "solo_db": -0.11542964726686478,
+        "absent_db": -46.8806266784668
+      },
+      {
+        "enroll": "LibriSpeech/dev-clean-2/6241/61943/6241-61943-0000.flac",
+        "target": "LibriSpeech/dev-clean-2/6241/61943/6241-61943-0001.flac",
+        "interferer": "LibriSpeech/dev-clean-2/5895/34615/5895-34615-0000.flac",
+        "input_db": -0.0032955030530341543,
+        "si_sdr_db": 7.040165699826039,
+        "improvement_db": 7.043461202879073,
+        "solo_db": -0.15964685007929802,
+        "absent_db": -17.071655988693237
+      },
+      {
+        "enroll": "LibriSpeech/dev-clean-2/6295/244435/6295-244435-0001.flac",
+        "target": "LibriSpeech/dev-clean-2/6295/244435/6295-244435-0002.flac",
+        "interferer": "LibriSpeech/dev-clean-2/6319/57405/6319-57405-0001.flac",
+        "input_db": 0.03989979133853963,
+        "si_sdr_db": 6.936807334182905,
+        "improvement_db": 6.896907542844366,
+        "solo_db": -0.52251186221838,
+        "absent_db": -39.13471221923828
+      },
+      {
+        "enroll": "LibriSpeech/dev-clean-2/6319/57405/6319-57405-0000.flac",
+        "target": "LibriSpeech/dev-clean-2/6319/57405/6319-57405-0001.flac",
+        "interferer": "LibriSpeech/dev-clean-2/6295/244435/6295-244435-0002.flac",
+        "input_db": 0.03989966290329047,
+        "si_sdr_db": 8.577305776247792,
+        "improvement_db": 8.537406113344503,
+        "solo_db": -0.17428923398256302,
+        "absent_db": -70.13694763183594
+      },
+      {
+        "enroll": "LibriSpeech/dev-clean-2/777/126732/777-126732-0002.flac",
+        "target": "LibriSpeech/dev-clean-2/777/126732/777-126732-0003.flac",
+        "interferer": "LibriSpeech/dev-clean-2/7850/281318/7850-281318-0000.flac",
+        "input_db": -0.00973871144033291,
+        "si_sdr_db": 9.510827074432752,
+        "improvement_db": 9.520565785873085,
+        "solo_db": -0.0547371432185173,
+        "absent_db": -57.44702339172363
+      },
+      {
+        "enroll": "LibriSpeech/dev-clean-2/7850/281318/7850-281318-0004.flac",
+        "target": "LibriSpeech/dev-clean-2/7850/281318/7850-281318-0000.flac",
+        "interferer": "LibriSpeech/dev-clean-2/777/126732/777-126732-0003.flac",
+        "input_db": -0.00973337147606687,
+        "si_sdr_db": 9.502354544738264,
+        "improvement_db": 9.51208791621433,
+        "solo_db": -0.08671609684824944,
+        "absent_db": -48.34473133087158
+      },
+      {
+        "enroll": "LibriSpeech/dev-clean-2/7976/110523/7976-110523-0000.flac",
+        "target": "LibriSpeech/dev-clean-2/7976/110523/7976-110523-0001.flac",
+        "interferer": "LibriSpeech/dev-clean-2/8297/275156/8297-275156-0000.flac",
+        "input_db": 0.0028462633614111826,
+        "si_sdr_db": 9.912297541405998,
+        "improvement_db": 9.909451278044587,
+        "solo_db": -0.03970026504248381,
+        "absent_db": -73.37269306182861
+      },
+      {
+        "enroll": "LibriSpeech/dev-clean-2/8297/275156/8297-275156-0002.flac",
+        "target": "LibriSpeech/dev-clean-2/8297/275156/8297-275156-0000.flac",
+        "interferer": "LibriSpeech/dev-clean-2/7976/110523/7976-110523-0001.flac",
+        "input_db": 0.002850812687134009,
+        "si_sdr_db": 9.464431518270379,
+        "improvement_db": 9.461580705583245,
+        "solo_db": -0.09427810087800026,
+        "absent_db": -78.60774517059326
+      },
+      {
+        "enroll": "LibriSpeech/dev-clean-2/84/121550/84-121550-0000.flac",
+        "target": "LibriSpeech/dev-clean-2/84/121550/84-121550-0001.flac",
+        "interferer": "LibriSpeech/dev-clean-2/8842/304647/8842-304647-0002.flac",
+        "input_db": 0.1405708249109402,
+        "si_sdr_db": 2.6461732787774683,
+        "improvement_db": 2.505602453866528,
+        "solo_db": -0.0464146351441741,
+        "absent_db": -32.912185192108154
+      },
+      {
+        "enroll": "LibriSpeech/dev-clean-2/8842/304647/8842-304647-0000.flac",
+        "target": "LibriSpeech/dev-clean-2/8842/304647/8842-304647-0002.flac",
+        "interferer": "LibriSpeech/dev-clean-2/84/121550/84-121550-0001.flac",
+        "input_db": 0.1405780672445698,
+        "si_sdr_db": 2.9502736627957704,
+        "improvement_db": 2.8096955955512004,
+        "solo_db": -0.10866907425224781,
+        "absent_db": -0.17940964549779892
+      }
+    ]
+  },
+  "int8": {
+    "summary": {
+      "si_sdr_db": {
+        "median": 1.2992132981366575,
+        "muted": 0
+      },
+      "improvement_db": {
+        "median": 1.3150790033743864,
+        "muted": 0,
+        "mean": 2.2028918593532523
+      },
+      "solo_db": {
+        "median": -0.024039886193349957,
+        "muted": 0
+      },
+      "absent_db": {
+        "median": -9.88467812538147,
+        "muted": 0
+      },
+      "nonpositive_or_muted": 5,
+      "absent_louder_than_minus_10": 12,
+      "solo_below_minus_6": 0
+    },
+    "trials": [
+      {
+        "enroll": "LibriSpeech/dev-clean-2/174/168635/174-168635-0002.flac",
+        "target": "LibriSpeech/dev-clean-2/174/168635/174-168635-0000.flac",
+        "interferer": "LibriSpeech/dev-clean-2/1988/147956/1988-147956-0001.flac",
+        "input_db": 0.1766603448111931,
+        "si_sdr_db": 0.48819055908740744,
+        "improvement_db": 0.3115302142762143,
+        "solo_db": -0.07657434791326523,
+        "absent_db": -0.15700798481702805
+      },
+      {
+        "enroll": "LibriSpeech/dev-clean-2/1988/147956/1988-147956-0000.flac",
+        "target": "LibriSpeech/dev-clean-2/1988/147956/1988-147956-0001.flac",
+        "interferer": "LibriSpeech/dev-clean-2/174/168635/174-168635-0000.flac",
+        "input_db": -0.08863877492784512,
+        "si_sdr_db": 0.30485547752094255,
+        "improvement_db": 0.39349425244878766,
+        "solo_db": -0.14357362873852253,
+        "absent_db": -6.958327889442444
+      },
+      {
+        "enroll": "LibriSpeech/dev-clean-2/1993/147964/1993-147964-0000.flac",
+        "target": "LibriSpeech/dev-clean-2/1993/147964/1993-147964-0001.flac",
+        "interferer": "LibriSpeech/dev-clean-2/2035/147960/2035-147960-0001.flac",
+        "input_db": 0.06331305536742964,
+        "si_sdr_db": 0.33751583440300964,
+        "improvement_db": 0.27420277903558,
+        "solo_db": -0.018593587446957827,
+        "absent_db": -0.05836296360939741
+      },
+      {
+        "enroll": "LibriSpeech/dev-clean-2/2035/147960/2035-147960-0000.flac",
+        "target": "LibriSpeech/dev-clean-2/2035/147960/2035-147960-0001.flac",
+        "interferer": "LibriSpeech/dev-clean-2/1993/147964/1993-147964-0001.flac",
+        "input_db": 0.06332903839543955,
+        "si_sdr_db": -0.4577349847386395,
+        "improvement_db": -0.5210640231340791,
+        "solo_db": -0.06149860564619303,
+        "absent_db": -0.01919856294989586
+      },
+      {
+        "enroll": "LibriSpeech/dev-clean-2/2412/153948/2412-153948-0000.flac",
+        "target": "LibriSpeech/dev-clean-2/2412/153948/2412-153948-0001.flac",
+        "interferer": "LibriSpeech/dev-clean-2/2428/83699/2428-83699-0002.flac",
+        "input_db": 0.027274685178044565,
+        "si_sdr_db": 3.0618085951998104,
+        "improvement_db": 3.0345339100217656,
+        "solo_db": -0.015970265958458185,
+        "absent_db": -25.594255924224854
+      },
+      {
+        "enroll": "LibriSpeech/dev-clean-2/2428/83699/2428-83699-0000.flac",
+        "target": "LibriSpeech/dev-clean-2/2428/83699/2428-83699-0002.flac",
+        "interferer": "LibriSpeech/dev-clean-2/2412/153948/2412-153948-0001.flac",
+        "input_db": 0.027293603543863725,
+        "si_sdr_db": 1.5183789471769493,
+        "improvement_db": 1.4910853436330855,
+        "solo_db": -0.013377292780205607,
+        "absent_db": -17.834666967391968
+      },
+      {
+        "enroll": "LibriSpeech/dev-clean-2/251/118436/251-118436-0000.flac",
+        "target": "LibriSpeech/dev-clean-2/251/118436/251-118436-0001.flac",
+        "interferer": "LibriSpeech/dev-clean-2/2803/154320/2803-154320-0001.flac",
+        "input_db": 0.19017334932760366,
+        "si_sdr_db": -3.5486848863096525,
+        "improvement_db": -3.738858235637256,
+        "solo_db": -0.0014031327737029642,
+        "absent_db": -0.02388621447607875
+      },
+      {
+        "enroll": "LibriSpeech/dev-clean-2/2803/154320/2803-154320-0000.flac",
+        "target": "LibriSpeech/dev-clean-2/2803/154320/2803-154320-0001.flac",
+        "interferer": "LibriSpeech/dev-clean-2/251/118436/251-118436-0001.flac",
+        "input_db": 0.19017236458076692,
+        "si_sdr_db": 2.217468913789534,
+        "improvement_db": 2.027296549208767,
+        "solo_db": -0.023825995158404112,
+        "absent_db": -0.0045415860950015485
+      },
+      {
+        "enroll": "LibriSpeech/dev-clean-2/3000/15664/3000-15664-0001.flac",
+        "target": "LibriSpeech/dev-clean-2/3000/15664/3000-15664-0002.flac",
+        "interferer": "LibriSpeech/dev-clean-2/3536/23268/3536-23268-0001.flac",
+        "input_db": -0.01650648891746346,
+        "si_sdr_db": 10.483018069738163,
+        "improvement_db": 10.499524558655626,
+        "solo_db": -0.012625993695110083,
+        "absent_db": -54.17872905731201
+      },
+      {
+        "enroll": "LibriSpeech/dev-clean-2/3536/23268/3536-23268-0000.flac",
+        "target": "LibriSpeech/dev-clean-2/3536/23268/3536-23268-0001.flac",
+        "interferer": "LibriSpeech/dev-clean-2/3000/15664/3000-15664-0002.flac",
+        "input_db": -0.016529533041986157,
+        "si_sdr_db": 6.16650955528955,
+        "improvement_db": 6.183039088331536,
+        "solo_db": -0.08724790997803211,
+        "absent_db": -7.617079019546509
+      },
+      {
+        "enroll": "LibriSpeech/dev-clean-2/3576/138058/3576-138058-0000.flac",
+        "target": "LibriSpeech/dev-clean-2/3576/138058/3576-138058-0001.flac",
+        "interferer": "LibriSpeech/dev-clean-2/3752/4944/3752-4944-0000.flac",
+        "input_db": -0.18563340932596906,
+        "si_sdr_db": -0.3499173034122728,
+        "improvement_db": -0.16428389408630373,
+        "solo_db": -0.16722144559025764,
+        "absent_db": -23.866994380950928
+      },
+      {
+        "enroll": "LibriSpeech/dev-clean-2/3752/4944/3752-4944-0012.flac",
+        "target": "LibriSpeech/dev-clean-2/3752/4944/3752-4944-0000.flac",
+        "interferer": "LibriSpeech/dev-clean-2/3576/138058/3576-138058-0001.flac",
+        "input_db": -0.18561187499890824,
+        "si_sdr_db": -0.15225849732392904,
+        "improvement_db": 0.0333533776749792,
+        "solo_db": -0.0053160160314291716,
+        "absent_db": -0.16130173578858376
+      },
+      {
+        "enroll": "LibriSpeech/dev-clean-2/5338/24640/5338-24640-0001.flac",
+        "target": "LibriSpeech/dev-clean-2/5338/24640/5338-24640-0000.flac",
+        "interferer": "LibriSpeech/dev-clean-2/5694/64038/5694-64038-0001.flac",
+        "input_db": -0.05902501401932193,
+        "si_sdr_db": 1.0800476490963655,
+        "improvement_db": 1.1390726631156876,
+        "solo_db": -0.021028274204581976,
+        "absent_db": -49.89457130432129
+      },
+      {
+        "enroll": "LibriSpeech/dev-clean-2/5694/64038/5694-64038-0002.flac",
+        "target": "LibriSpeech/dev-clean-2/5694/64038/5694-64038-0001.flac",
+        "interferer": "LibriSpeech/dev-clean-2/5338/24640/5338-24640-0000.flac",
+        "input_db": -0.05902239835988501,
+        "si_sdr_db": -2.0410872593325737,
+        "improvement_db": -1.9820648609726887,
+        "solo_db": -0.016689174808561802,
+        "absent_db": -17.781306505203247
+      },
+      {
+        "enroll": "LibriSpeech/dev-clean-2/5895/34615/5895-34615-0002.flac",
+        "target": "LibriSpeech/dev-clean-2/5895/34615/5895-34615-0000.flac",
+        "interferer": "LibriSpeech/dev-clean-2/6241/61943/6241-61943-0001.flac",
+        "input_db": -0.0032747110935512393,
+        "si_sdr_db": 5.017465101606364,
+        "improvement_db": 5.020739812699915,
+        "solo_db": -0.024253777228295803,
+        "absent_db": -20.656473636627197
+      },
+      {
+        "enroll": "LibriSpeech/dev-clean-2/6241/61943/6241-61943-0000.flac",
+        "target": "LibriSpeech/dev-clean-2/6241/61943/6241-61943-0001.flac",
+        "interferer": "LibriSpeech/dev-clean-2/5895/34615/5895-34615-0000.flac",
+        "input_db": -0.0032955030530341543,
+        "si_sdr_db": 0.09968405232978649,
+        "improvement_db": 0.10297955538282064,
+        "solo_db": -0.030384708661586046,
+        "absent_db": -0.028871437534689903
+      },
+      {
+        "enroll": "LibriSpeech/dev-clean-2/6295/244435/6295-244435-0001.flac",
+        "target": "LibriSpeech/dev-clean-2/6295/244435/6295-244435-0002.flac",
+        "interferer": "LibriSpeech/dev-clean-2/6319/57405/6319-57405-0001.flac",
+        "input_db": 0.03989979133853963,
+        "si_sdr_db": 5.282487679434889,
+        "improvement_db": 5.24258788809635,
+        "solo_db": -0.28021426871418953,
+        "absent_db": -12.15227723121643
+      },
+      {
+        "enroll": "LibriSpeech/dev-clean-2/6319/57405/6319-57405-0000.flac",
+        "target": "LibriSpeech/dev-clean-2/6319/57405/6319-57405-0001.flac",
+        "interferer": "LibriSpeech/dev-clean-2/6295/244435/6295-244435-0002.flac",
+        "input_db": 0.03989966290329047,
+        "si_sdr_db": 6.439509732941053,
+        "improvement_db": 6.399610070037762,
+        "solo_db": -0.09574837051331997,
+        "absent_db": -29.600918292999268
+      },
+      {
+        "enroll": "LibriSpeech/dev-clean-2/777/126732/777-126732-0002.flac",
+        "target": "LibriSpeech/dev-clean-2/777/126732/777-126732-0003.flac",
+        "interferer": "LibriSpeech/dev-clean-2/7850/281318/7850-281318-0000.flac",
+        "input_db": -0.00973871144033291,
+        "si_sdr_db": 2.0744677814802253,
+        "improvement_db": 2.084206492920558,
+        "solo_db": -0.028131783474236727,
+        "absent_db": -0.6352651119232178
+      },
+      {
+        "enroll": "LibriSpeech/dev-clean-2/7850/281318/7850-281318-0004.flac",
+        "target": "LibriSpeech/dev-clean-2/7850/281318/7850-281318-0000.flac",
+        "interferer": "LibriSpeech/dev-clean-2/777/126732/777-126732-0003.flac",
+        "input_db": -0.00973337147606687,
+        "si_sdr_db": 4.862037313770243,
+        "improvement_db": 4.871770685246309,
+        "solo_db": -0.027275856118649244,
+        "absent_db": -25.05380630493164
+      },
+      {
+        "enroll": "LibriSpeech/dev-clean-2/7976/110523/7976-110523-0000.flac",
+        "target": "LibriSpeech/dev-clean-2/7976/110523/7976-110523-0001.flac",
+        "interferer": "LibriSpeech/dev-clean-2/8297/275156/8297-275156-0000.flac",
+        "input_db": 0.0028462633614111826,
+        "si_sdr_db": 2.9569079677155576,
+        "improvement_db": 2.9540617043541464,
+        "solo_db": -0.01656105392612517,
+        "absent_db": -20.35719633102417
+      },
+      {
+        "enroll": "LibriSpeech/dev-clean-2/8297/275156/8297-275156-0002.flac",
+        "target": "LibriSpeech/dev-clean-2/8297/275156/8297-275156-0000.flac",
+        "interferer": "LibriSpeech/dev-clean-2/7976/110523/7976-110523-0001.flac",
+        "input_db": 0.002850812687134009,
+        "si_sdr_db": 7.454450701147497,
+        "improvement_db": 7.451599888460363,
+        "solo_db": -0.0007149998418753967,
+        "absent_db": -59.85100269317627
+      },
+      {
+        "enroll": "LibriSpeech/dev-clean-2/84/121550/84-121550-0000.flac",
+        "target": "LibriSpeech/dev-clean-2/84/121550/84-121550-0001.flac",
+        "interferer": "LibriSpeech/dev-clean-2/8842/304647/8842-304647-0002.flac",
+        "input_db": 0.1405708249109402,
+        "si_sdr_db": -0.13394966948706152,
+        "improvement_db": -0.27452049439800175,
+        "solo_db": -0.005838212091475725,
+        "absent_db": -0.05580732598900795
+      },
+      {
+        "enroll": "LibriSpeech/dev-clean-2/8842/304647/8842-304647-0000.flac",
+        "target": "LibriSpeech/dev-clean-2/8842/304647/8842-304647-0002.flac",
+        "interferer": "LibriSpeech/dev-clean-2/84/121550/84-121550-0001.flac",
+        "input_db": 0.1405780672445698,
+        "si_sdr_db": 0.17608536635070327,
+        "improvement_db": 0.035507299106133455,
+        "solo_db": -0.052484143525362015,
+        "absent_db": -0.004714596434496343
+      }
+    ]
+  },
+  "agent": {
+    "summary": {
+      "si_sdr_db": {
+        "median": 1.7965416635882439,
+        "muted": 0
+      },
+      "improvement_db": {
+        "median": 1.9188601080973589,
+        "muted": 0,
+        "mean": 2.0603558946864715
+      },
+      "solo_db": {
+        "median": -0.04548755008727312,
+        "muted": 0
+      },
+      "absent_db": {
+        "median": -0.14398207888007164,
+        "muted": 9
+      },
+      "nonpositive_or_muted": 6,
+      "absent_louder_than_minus_10": 12,
+      "solo_below_minus_6": 0
+    },
+    "trials": [
+      {
+        "enroll": "LibriSpeech/dev-clean-2/174/168635/174-168635-0002.flac",
+        "target": "LibriSpeech/dev-clean-2/174/168635/174-168635-0000.flac",
+        "interferer": "LibriSpeech/dev-clean-2/1988/147956/1988-147956-0001.flac",
+        "input_db": 0.1766603448111931,
+        "si_sdr_db": 0.7460137807513099,
+        "improvement_db": 0.5693534359401168,
+        "solo_db": -0.07374444510787725,
+        "absent_db": -0.11126862838864326
+      },
+      {
+        "enroll": "LibriSpeech/dev-clean-2/1988/147956/1988-147956-0000.flac",
+        "target": "LibriSpeech/dev-clean-2/1988/147956/1988-147956-0001.flac",
+        "interferer": "LibriSpeech/dev-clean-2/174/168635/174-168635-0000.flac",
+        "input_db": -0.08863877492784512,
+        "si_sdr_db": -0.42141008247634193,
+        "improvement_db": -0.3327713075484968,
+        "solo_db": -0.07799199782311916,
+        "absent_db": -8.837534189224243
+      },
+      {
+        "enroll": "LibriSpeech/dev-clean-2/1993/147964/1993-147964-0000.flac",
+        "target": "LibriSpeech/dev-clean-2/1993/147964/1993-147964-0001.flac",
+        "interferer": "LibriSpeech/dev-clean-2/2035/147960/2035-147960-0001.flac",
+        "input_db": 0.06331305536742964,
+        "si_sdr_db": 0.5495015282194785,
+        "improvement_db": 0.48618847285204886,
+        "solo_db": -0.04050644114613533,
+        "absent_db": -0.06540997419506311
+      },
+      {
+        "enroll": "LibriSpeech/dev-clean-2/2035/147960/2035-147960-0000.flac",
+        "target": "LibriSpeech/dev-clean-2/2035/147960/2035-147960-0001.flac",
+        "interferer": "LibriSpeech/dev-clean-2/1993/147964/1993-147964-0001.flac",
+        "input_db": 0.06332903839543955,
+        "si_sdr_db": -1.995006937444999,
+        "improvement_db": -2.0583359758404387,
+        "solo_db": -0.06586798001080751,
+        "absent_db": -0.04099851008504629
+      },
+      {
+        "enroll": "LibriSpeech/dev-clean-2/2412/153948/2412-153948-0000.flac",
+        "target": "LibriSpeech/dev-clean-2/2412/153948/2412-153948-0001.flac",
+        "interferer": "LibriSpeech/dev-clean-2/2428/83699/2428-83699-0002.flac",
+        "input_db": 0.027274685178044565,
+        "si_sdr_db": 2.2320326393128584,
+        "improvement_db": 2.2047579541348137,
+        "solo_db": -0.02073350129649043,
+        "absent_db": null
+      },
+      {
+        "enroll": "LibriSpeech/dev-clean-2/2428/83699/2428-83699-0000.flac",
+        "target": "LibriSpeech/dev-clean-2/2428/83699/2428-83699-0002.flac",
+        "interferer": "LibriSpeech/dev-clean-2/2412/153948/2412-153948-0001.flac",
+        "input_db": 0.027293603543863725,
+        "si_sdr_db": 1.2731530123916728,
+        "improvement_db": 1.245859408847809,
+        "solo_db": -0.01614142907783389,
+        "absent_db": null
+      },
+      {
+        "enroll": "LibriSpeech/dev-clean-2/251/118436/251-118436-0000.flac",
+        "target": "LibriSpeech/dev-clean-2/251/118436/251-118436-0001.flac",
+        "interferer": "LibriSpeech/dev-clean-2/2803/154320/2803-154320-0001.flac",
+        "input_db": 0.19017334932760366,
+        "si_sdr_db": -5.52282199597488,
+        "improvement_db": -5.712995345302484,
+        "solo_db": -0.025734049268066883,
+        "absent_db": -0.029003897216171026
+      },
+      {
+        "enroll": "LibriSpeech/dev-clean-2/2803/154320/2803-154320-0000.flac",
+        "target": "LibriSpeech/dev-clean-2/2803/154320/2803-154320-0001.flac",
+        "interferer": "LibriSpeech/dev-clean-2/251/118436/251-118436-0001.flac",
+        "input_db": 0.19017236458076692,
+        "si_sdr_db": 2.6791204692437613,
+        "improvement_db": 2.4889481046629944,
+        "solo_db": -0.03152619814500213,
+        "absent_db": -0.030153000261634588
+      },
+      {
+        "enroll": "LibriSpeech/dev-clean-2/3000/15664/3000-15664-0001.flac",
+        "target": "LibriSpeech/dev-clean-2/3000/15664/3000-15664-0002.flac",
+        "interferer": "LibriSpeech/dev-clean-2/3536/23268/3536-23268-0001.flac",
+        "input_db": -0.01650648891746346,
+        "si_sdr_db": 9.25206372006609,
+        "improvement_db": 9.268570208983553,
+        "solo_db": -0.06433391012251377,
+        "absent_db": null
+      },
+      {
+        "enroll": "LibriSpeech/dev-clean-2/3536/23268/3536-23268-0000.flac",
+        "target": "LibriSpeech/dev-clean-2/3536/23268/3536-23268-0001.flac",
+        "interferer": "LibriSpeech/dev-clean-2/3000/15664/3000-15664-0002.flac",
+        "input_db": -0.016529533041986157,
+        "si_sdr_db": 4.58445145059913,
+        "improvement_db": 4.600980983641116,
+        "solo_db": -0.07148703560233116,
+        "absent_db": -3.9326652884483337
+      },
+      {
+        "enroll": "LibriSpeech/dev-clean-2/3576/138058/3576-138058-0000.flac",
+        "target": "LibriSpeech/dev-clean-2/3576/138058/3576-138058-0001.flac",
+        "interferer": "LibriSpeech/dev-clean-2/3752/4944/3752-4944-0000.flac",
+        "input_db": -0.18563340932596906,
+        "si_sdr_db": -0.6437173770257343,
+        "improvement_db": -0.4580839676997652,
+        "solo_db": -0.1664947159588337,
+        "absent_db": null
+      },
+      {
+        "enroll": "LibriSpeech/dev-clean-2/3752/4944/3752-4944-0012.flac",
+        "target": "LibriSpeech/dev-clean-2/3752/4944/3752-4944-0000.flac",
+        "interferer": "LibriSpeech/dev-clean-2/3576/138058/3576-138058-0001.flac",
+        "input_db": -0.18561187499890824,
+        "si_sdr_db": 1.5405004978897892,
+        "improvement_db": 1.7261123728886973,
+        "solo_db": -0.021785490680485964,
+        "absent_db": -0.15161099843680859
+      },
+      {
+        "enroll": "LibriSpeech/dev-clean-2/5338/24640/5338-24640-0001.flac",
+        "target": "LibriSpeech/dev-clean-2/5338/24640/5338-24640-0000.flac",
+        "interferer": "LibriSpeech/dev-clean-2/5694/64038/5694-64038-0001.flac",
+        "input_db": -0.05902501401932193,
+        "si_sdr_db": 2.0525828292866986,
+        "improvement_db": 2.1116078433060204,
+        "solo_db": -0.05533265881240368,
+        "absent_db": null
+      },
+      {
+        "enroll": "LibriSpeech/dev-clean-2/5694/64038/5694-64038-0002.flac",
+        "target": "LibriSpeech/dev-clean-2/5694/64038/5694-64038-0001.flac",
+        "interferer": "LibriSpeech/dev-clean-2/5338/24640/5338-24640-0000.flac",
+        "input_db": -0.05902239835988501,
+        "si_sdr_db": -0.8621337639566939,
+        "improvement_db": -0.803111365596809,
+        "solo_db": -0.037816178519278765,
+        "absent_db": -19.240407943725586
+      },
+      {
+        "enroll": "LibriSpeech/dev-clean-2/5895/34615/5895-34615-0002.flac",
+        "target": "LibriSpeech/dev-clean-2/5895/34615/5895-34615-0000.flac",
+        "interferer": "LibriSpeech/dev-clean-2/6241/61943/6241-61943-0001.flac",
+        "input_db": -0.0032747110935512393,
+        "si_sdr_db": 4.431565100153231,
+        "improvement_db": 4.434839811246782,
+        "solo_db": -0.029383625369518995,
+        "absent_db": null
+      },
+      {
+        "enroll": "LibriSpeech/dev-clean-2/6241/61943/6241-61943-0000.flac",
+        "target": "LibriSpeech/dev-clean-2/6241/61943/6241-61943-0001.flac",
+        "interferer": "LibriSpeech/dev-clean-2/5895/34615/5895-34615-0000.flac",
+        "input_db": -0.0032955030530341543,
+        "si_sdr_db": 0.8545704171161372,
+        "improvement_db": 0.8578659201691714,
+        "solo_db": -0.07239744532853365,
+        "absent_db": -0.14398207888007164
+      },
+      {
+        "enroll": "LibriSpeech/dev-clean-2/6295/244435/6295-244435-0001.flac",
+        "target": "LibriSpeech/dev-clean-2/6295/244435/6295-244435-0002.flac",
+        "interferer": "LibriSpeech/dev-clean-2/6319/57405/6319-57405-0001.flac",
+        "input_db": 0.03989979133853963,
+        "si_sdr_db": 4.818825674349395,
+        "improvement_db": 4.778925883010856,
+        "solo_db": -0.2982296608388424,
+        "absent_db": null
+      },
+      {
+        "enroll": "LibriSpeech/dev-clean-2/6319/57405/6319-57405-0000.flac",
+        "target": "LibriSpeech/dev-clean-2/6319/57405/6319-57405-0001.flac",
+        "interferer": "LibriSpeech/dev-clean-2/6295/244435/6295-244435-0002.flac",
+        "input_db": 0.03989966290329047,
+        "si_sdr_db": 4.536560979617858,
+        "improvement_db": 4.496661316714567,
+        "solo_db": -0.1243563462048769,
+        "absent_db": null
+      },
+      {
+        "enroll": "LibriSpeech/dev-clean-2/777/126732/777-126732-0002.flac",
+        "target": "LibriSpeech/dev-clean-2/777/126732/777-126732-0003.flac",
+        "interferer": "LibriSpeech/dev-clean-2/7850/281318/7850-281318-0000.flac",
+        "input_db": -0.00973871144033291,
+        "si_sdr_db": 4.7364986825603514,
+        "improvement_db": 4.746237394000684,
+        "solo_db": -0.03798101330175996,
+        "absent_db": -6.266278028488159
+      },
+      {
+        "enroll": "LibriSpeech/dev-clean-2/7850/281318/7850-281318-0004.flac",
+        "target": "LibriSpeech/dev-clean-2/7850/281318/7850-281318-0000.flac",
+        "interferer": "LibriSpeech/dev-clean-2/777/126732/777-126732-0003.flac",
+        "input_db": -0.00973337147606687,
+        "si_sdr_db": 3.8027042133520355,
+        "improvement_db": 3.8124375848281025,
+        "solo_db": -0.05046865902841091,
+        "absent_db": -15.180598497390747
+      },
+      {
+        "enroll": "LibriSpeech/dev-clean-2/7976/110523/7976-110523-0000.flac",
+        "target": "LibriSpeech/dev-clean-2/7976/110523/7976-110523-0001.flac",
+        "interferer": "LibriSpeech/dev-clean-2/8297/275156/8297-275156-0000.flac",
+        "input_db": 0.0028462633614111826,
+        "si_sdr_db": 3.3155568080763507,
+        "improvement_db": 3.3127105447149394,
+        "solo_db": -0.035038897767663,
+        "absent_db": -12.194768190383911
+      },
+      {
+        "enroll": "LibriSpeech/dev-clean-2/8297/275156/8297-275156-0002.flac",
+        "target": "LibriSpeech/dev-clean-2/8297/275156/8297-275156-0000.flac",
+        "interferer": "LibriSpeech/dev-clean-2/7976/110523/7976-110523-0001.flac",
+        "input_db": 0.002850812687134009,
+        "si_sdr_db": 8.221239961830415,
+        "improvement_db": 8.218389149143281,
+        "solo_db": -0.017431487794965506,
+        "absent_db": null
+      },
+      {
+        "enroll": "LibriSpeech/dev-clean-2/84/121550/84-121550-0000.flac",
+        "target": "LibriSpeech/dev-clean-2/84/121550/84-121550-0001.flac",
+        "interferer": "LibriSpeech/dev-clean-2/8842/304647/8842-304647-0002.flac",
+        "input_db": 0.1405708249109402,
+        "si_sdr_db": -0.9904090351682662,
+        "improvement_db": -1.1309798600792065,
+        "solo_db": -0.01636861590668559,
+        "absent_db": -0.09422890841960907
+      },
+      {
+        "enroll": "LibriSpeech/dev-clean-2/8842/304647/8842-304647-0000.flac",
+        "target": "LibriSpeech/dev-clean-2/8842/304647/8842-304647-0002.flac",
+        "interferer": "LibriSpeech/dev-clean-2/84/121550/84-121550-0001.flac",
+        "input_db": 0.1405780672445698,
+        "si_sdr_db": 0.7249509727015226,
+        "improvement_db": 0.5843729054569529,
+        "solo_db": -0.09144190698862076,
+        "absent_db": -0.013343588216230273
+      }
+    ]
+  },
+  "bsrnn": {
+    "summary": {
+      "si_sdr_db": {
+        "median": 13.11874002614469,
+        "muted": 0
+      },
+      "improvement_db": {
+        "median": 13.007690760139653,
+        "muted": 0,
+        "mean": 9.736694564418265
+      },
+      "solo_db": {
+        "median": 0.11590078007429838,
+        "muted": 0
+      },
+      "absent_db": {
+        "median": -33.65719676017761,
+        "muted": 0
+      },
+      "nonpositive_or_muted": 1,
+      "absent_louder_than_minus_10": 2,
+      "solo_below_minus_6": 6
+    },
+    "trials": [
+      {
+        "enroll": "LibriSpeech/dev-clean-2/174/168635/174-168635-0002.flac",
+        "target": "LibriSpeech/dev-clean-2/174/168635/174-168635-0000.flac",
+        "interferer": "LibriSpeech/dev-clean-2/1988/147956/1988-147956-0001.flac",
+        "input_db": 0.1766603448111931,
+        "si_sdr_db": 3.7831872953737533,
+        "improvement_db": 3.6065269505625603,
+        "solo_db": -2.32245072722435,
+        "absent_db": -19.50330138206482
+      },
+      {
+        "enroll": "LibriSpeech/dev-clean-2/1988/147956/1988-147956-0000.flac",
+        "target": "LibriSpeech/dev-clean-2/1988/147956/1988-147956-0001.flac",
+        "interferer": "LibriSpeech/dev-clean-2/174/168635/174-168635-0000.flac",
+        "input_db": -0.08863877492784512,
+        "si_sdr_db": 14.310944009984944,
+        "improvement_db": 14.39958278491279,
+        "solo_db": 0.47828834503889084,
+        "absent_db": -31.858179569244385
+      },
+      {
+        "enroll": "LibriSpeech/dev-clean-2/1993/147964/1993-147964-0000.flac",
+        "target": "LibriSpeech/dev-clean-2/1993/147964/1993-147964-0001.flac",
+        "interferer": "LibriSpeech/dev-clean-2/2035/147960/2035-147960-0001.flac",
+        "input_db": 0.06331305536742964,
+        "si_sdr_db": 0.834034267144699,
+        "improvement_db": 0.7707212117772694,
+        "solo_db": -0.7039634138345718,
+        "absent_db": -5.370932221412659
+      },
+      {
+        "enroll": "LibriSpeech/dev-clean-2/2035/147960/2035-147960-0000.flac",
+        "target": "LibriSpeech/dev-clean-2/2035/147960/2035-147960-0001.flac",
+        "interferer": "LibriSpeech/dev-clean-2/1993/147964/1993-147964-0001.flac",
+        "input_db": 0.06332903839543955,
+        "si_sdr_db": 10.386148102924562,
+        "improvement_db": 10.322819064529122,
+        "solo_db": 0.41509833186864853,
+        "absent_db": -32.84567356109619
+      },
+      {
+        "enroll": "LibriSpeech/dev-clean-2/2412/153948/2412-153948-0000.flac",
+        "target": "LibriSpeech/dev-clean-2/2412/153948/2412-153948-0001.flac",
+        "interferer": "LibriSpeech/dev-clean-2/2428/83699/2428-83699-0002.flac",
+        "input_db": 0.027274685178044565,
+        "si_sdr_db": 14.270394581569288,
+        "improvement_db": 14.243119896391244,
+        "solo_db": 0.7089052349328995,
+        "absent_db": -39.1680383682251
+      },
+      {
+        "enroll": "LibriSpeech/dev-clean-2/2428/83699/2428-83699-0000.flac",
+        "target": "LibriSpeech/dev-clean-2/2428/83699/2428-83699-0002.flac",
+        "interferer": "LibriSpeech/dev-clean-2/2412/153948/2412-153948-0001.flac",
+        "input_db": 0.027293603543863725,
+        "si_sdr_db": 9.607558886643663,
+        "improvement_db": 9.580265283099799,
+        "solo_db": -14.906268119812012,
+        "absent_db": -41.062984466552734
+      },
+      {
+        "enroll": "LibriSpeech/dev-clean-2/251/118436/251-118436-0000.flac",
+        "target": "LibriSpeech/dev-clean-2/251/118436/251-118436-0001.flac",
+        "interferer": "LibriSpeech/dev-clean-2/2803/154320/2803-154320-0001.flac",
+        "input_db": 0.19017334932760366,
+        "si_sdr_db": -12.401253207890479,
+        "improvement_db": -12.591426557218082,
+        "solo_db": -25.36731719970703,
+        "absent_db": -29.81755256652832
+      },
+      {
+        "enroll": "LibriSpeech/dev-clean-2/2803/154320/2803-154320-0000.flac",
+        "target": "LibriSpeech/dev-clean-2/2803/154320/2803-154320-0001.flac",
+        "interferer": "LibriSpeech/dev-clean-2/251/118436/251-118436-0001.flac",
+        "input_db": 0.19017236458076692,
+        "si_sdr_db": 13.351818046218224,
+        "improvement_db": 13.161645681637456,
+        "solo_db": -0.9186062216758728,
+        "absent_db": -34.46871995925903
+      },
+      {
+        "enroll": "LibriSpeech/dev-clean-2/3000/15664/3000-15664-0001.flac",
+        "target": "LibriSpeech/dev-clean-2/3000/15664/3000-15664-0002.flac",
+        "interferer": "LibriSpeech/dev-clean-2/3536/23268/3536-23268-0001.flac",
+        "input_db": -0.01650648891746346,
+        "si_sdr_db": 15.027173891183752,
+        "improvement_db": 15.043680380101215,
+        "solo_db": 0.6714873015880585,
+        "absent_db": -35.86609601974487
+      },
+      {
+        "enroll": "LibriSpeech/dev-clean-2/3536/23268/3536-23268-0000.flac",
+        "target": "LibriSpeech/dev-clean-2/3536/23268/3536-23268-0001.flac",
+        "interferer": "LibriSpeech/dev-clean-2/3000/15664/3000-15664-0002.flac",
+        "input_db": -0.016529533041986157,
+        "si_sdr_db": 15.234624108163434,
+        "improvement_db": 15.25115364120542,
+        "solo_db": 0.5791928619146347,
+        "absent_db": -35.6266450881958
+      },
+      {
+        "enroll": "LibriSpeech/dev-clean-2/3576/138058/3576-138058-0000.flac",
+        "target": "LibriSpeech/dev-clean-2/3576/138058/3576-138058-0001.flac",
+        "interferer": "LibriSpeech/dev-clean-2/3752/4944/3752-4944-0000.flac",
+        "input_db": -0.18563340932596906,
+        "si_sdr_db": 0.9159063987208704,
+        "improvement_db": 1.1015398080468395,
+        "solo_db": -17.032498121261597,
+        "absent_db": -37.227747440338135
+      },
+      {
+        "enroll": "LibriSpeech/dev-clean-2/3752/4944/3752-4944-0012.flac",
+        "target": "LibriSpeech/dev-clean-2/3752/4944/3752-4944-0000.flac",
+        "interferer": "LibriSpeech/dev-clean-2/3576/138058/3576-138058-0001.flac",
+        "input_db": -0.18561187499890824,
+        "si_sdr_db": 3.551496896589973,
+        "improvement_db": 3.7371087715888813,
+        "solo_db": 0.5153654143214226,
+        "absent_db": -23.675060272216797
+      },
+      {
+        "enroll": "LibriSpeech/dev-clean-2/5338/24640/5338-24640-0001.flac",
+        "target": "LibriSpeech/dev-clean-2/5338/24640/5338-24640-0000.flac",
+        "interferer": "LibriSpeech/dev-clean-2/5694/64038/5694-64038-0001.flac",
+        "input_db": -0.05902501401932193,
+        "si_sdr_db": 14.590153291852538,
+        "improvement_db": 14.64917830587186,
+        "solo_db": 0.12695572338998318,
+        "absent_db": -31.847329139709473
+      },
+      {
+        "enroll": "LibriSpeech/dev-clean-2/5694/64038/5694-64038-0002.flac",
+        "target": "LibriSpeech/dev-clean-2/5694/64038/5694-64038-0001.flac",
+        "interferer": "LibriSpeech/dev-clean-2/5338/24640/5338-24640-0000.flac",
+        "input_db": -0.05902239835988501,
+        "si_sdr_db": 15.249072693883083,
+        "improvement_db": 15.308095092242967,
+        "solo_db": 0.6957700103521347,
+        "absent_db": -37.28666305541992
+      },
+      {
+        "enroll": "LibriSpeech/dev-clean-2/5895/34615/5895-34615-0002.flac",
+        "target": "LibriSpeech/dev-clean-2/5895/34615/5895-34615-0000.flac",
+        "interferer": "LibriSpeech/dev-clean-2/6241/61943/6241-61943-0001.flac",
+        "input_db": -0.0032747110935512393,
+        "si_sdr_db": 13.243166146402963,
+        "improvement_db": 13.246440857496514,
+        "solo_db": 0.4543934017419815,
+        "absent_db": -29.157822132110596
+      },
+      {
+        "enroll": "LibriSpeech/dev-clean-2/6241/61943/6241-61943-0000.flac",
+        "target": "LibriSpeech/dev-clean-2/6241/61943/6241-61943-0001.flac",
+        "interferer": "LibriSpeech/dev-clean-2/5895/34615/5895-34615-0000.flac",
+        "input_db": -0.0032955030530341543,
+        "si_sdr_db": 5.964058604911275,
+        "improvement_db": 5.96735410796431,
+        "solo_db": -19.862568378448486,
+        "absent_db": -39.80151414871216
+      },
+      {
+        "enroll": "LibriSpeech/dev-clean-2/6295/244435/6295-244435-0001.flac",
+        "target": "LibriSpeech/dev-clean-2/6295/244435/6295-244435-0002.flac",
+        "interferer": "LibriSpeech/dev-clean-2/6319/57405/6319-57405-0001.flac",
+        "input_db": 0.03989979133853963,
+        "si_sdr_db": 0.587941974179904,
+        "improvement_db": 0.5480421828413644,
+        "solo_db": -24.778809547424316,
+        "absent_db": -35.1615571975708
+      },
+      {
+        "enroll": "LibriSpeech/dev-clean-2/6319/57405/6319-57405-0000.flac",
+        "target": "LibriSpeech/dev-clean-2/6319/57405/6319-57405-0001.flac",
+        "interferer": "LibriSpeech/dev-clean-2/6295/244435/6295-244435-0002.flac",
+        "input_db": 0.03989966290329047,
+        "si_sdr_db": 11.379319590130697,
+        "improvement_db": 11.339419927227407,
+        "solo_db": 0.0655674934387207,
+        "absent_db": -29.701542854309082
+      },
+      {
+        "enroll": "LibriSpeech/dev-clean-2/777/126732/777-126732-0002.flac",
+        "target": "LibriSpeech/dev-clean-2/777/126732/777-126732-0003.flac",
+        "interferer": "LibriSpeech/dev-clean-2/7850/281318/7850-281318-0000.flac",
+        "input_db": -0.00973871144033291,
+        "si_sdr_db": 13.8514871514856,
+        "improvement_db": 13.861225862925933,
+        "solo_db": 0.4148821532726288,
+        "absent_db": -29.644994735717773
+      },
+      {
+        "enroll": "LibriSpeech/dev-clean-2/7850/281318/7850-281318-0004.flac",
+        "target": "LibriSpeech/dev-clean-2/7850/281318/7850-281318-0000.flac",
+        "interferer": "LibriSpeech/dev-clean-2/777/126732/777-126732-0003.flac",
+        "input_db": -0.00973337147606687,
+        "si_sdr_db": 13.822410849054783,
+        "improvement_db": 13.83214422053085,
+        "solo_db": -6.053715944290161,
+        "absent_db": -40.33808708190918
+      },
+      {
+        "enroll": "LibriSpeech/dev-clean-2/7976/110523/7976-110523-0000.flac",
+        "target": "LibriSpeech/dev-clean-2/7976/110523/7976-110523-0001.flac",
+        "interferer": "LibriSpeech/dev-clean-2/8297/275156/8297-275156-0000.flac",
+        "input_db": 0.0028462633614111826,
+        "si_sdr_db": 16.69993214976532,
+        "improvement_db": 16.697085886403908,
+        "solo_db": 0.10484583675861359,
+        "absent_db": -35.03110647201538
+      },
+      {
+        "enroll": "LibriSpeech/dev-clean-2/8297/275156/8297-275156-0002.flac",
+        "target": "LibriSpeech/dev-clean-2/8297/275156/8297-275156-0000.flac",
+        "interferer": "LibriSpeech/dev-clean-2/7976/110523/7976-110523-0001.flac",
+        "input_db": 0.002850812687134009,
+        "si_sdr_db": 16.649418136649693,
+        "improvement_db": 16.64656732396256,
+        "solo_db": 0.3837016224861145,
+        "absent_db": -40.67781925201416
+      },
+      {
+        "enroll": "LibriSpeech/dev-clean-2/84/121550/84-121550-0000.flac",
+        "target": "LibriSpeech/dev-clean-2/84/121550/84-121550-0001.flac",
+        "interferer": "LibriSpeech/dev-clean-2/8842/304647/8842-304647-0002.flac",
+        "input_db": 0.1405708249109402,
+        "si_sdr_db": 10.245213848205285,
+        "improvement_db": 10.104643023294345,
+        "solo_db": -0.49614354968070984,
+        "absent_db": -22.151272296905518
+      },
+      {
+        "enroll": "LibriSpeech/dev-clean-2/8842/304647/8842-304647-0000.flac",
+        "target": "LibriSpeech/dev-clean-2/8842/304647/8842-304647-0002.flac",
+        "interferer": "LibriSpeech/dev-clean-2/84/121550/84-121550-0001.flac",
+        "input_db": 0.1405780672445698,
+        "si_sdr_db": 12.994313905886418,
+        "improvement_db": 12.853735838641848,
+        "solo_db": 0.4470507800579071,
+        "absent_db": -3.0370336771011353
+      }
+    ]
+  }
+}
