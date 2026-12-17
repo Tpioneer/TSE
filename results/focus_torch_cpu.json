@@ -1,0 +1,76 @@
+{
+  "device": "cpu",
+  "torch": "2.7.1+cu128",
+  "gpu": null,
+  "sha256": "1d03259ee911eeb89cc964a9c312e33a00430f9ed2f1255893042c30bdda08a2",
+  "samples": 64053,
+  "parameters": 2147477,
+  "main": {
+    "max_abs": 6.705522537231445e-07,
+    "rms": 6.537731801803772e-08,
+    "snr_db": 123.3703017434192,
+    "si_sdr_db": 1.0524218473060183,
+    "reference_db": 1.0524217878737472,
+    "worst_index": 12568,
+    "elapsed_seconds": 2.0490688676945865,
+    "vs_8ms": {
+      "max_abs": 0.0,
+      "rms": 0.0
+    }
+  },
+  "split": {
+    "max_abs": 5.997717380523682e-07,
+    "rms": 3.963256930452006e-08,
+    "snr_db": 125.91876334552194,
+    "si_sdr_db": 5.065045643263351,
+    "reference_db": 5.065046692810137,
+    "worst_index": 12559,
+    "elapsed_seconds": 5.061442057136446,
+    "vs_8ms": {
+      "max_abs": 0.0,
+      "rms": 0.0
+    },
+    "suffix": [
+      {
+        "cut": 5333,
+        "protected": 4864,
+        "max_abs": 0.0,
+        "first_changed": 4887
+      },
+      {
+        "cut": 8000,
+        "protected": 7680,
+        "max_abs": 0.0,
+        "first_changed": 7685
+      },
+      {
+        "cut": 10683,
+        "protected": 10240,
+        "max_abs": 0.0,
+        "first_changed": 10241
+      },
+      {
+        "cut": 12127,
+        "protected": 11776,
+        "max_abs": 0.0,
+        "first_changed": 11777
+      },
+      {
+        "cut": 17333,
+        "protected": 16896,
+        "max_abs": 0.0,
+        "first_changed": 16897
+      },
+      {
+        "cut": 19040,
+        "protected": 18688,
+        "max_abs": 0.0,
+        "first_changed": 18689
+      }
+    ],
+    "sdk_vs_archive": {
+      "max_abs": 0.0,
+      "rms": 0.0
+    }
+  }
+}

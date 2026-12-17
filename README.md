@@ -8,6 +8,8 @@
 
 **Focus 1 专项** · [CPU 耗时与自建训练准备](research/Focus1_CPU与训练准备_20261217.md) 包含注册、8 ms 回调、Rust 算子拆解、公开训练资源核查和服务器自检。
 
+**Focus 1 训练复现** · [PyTorch 权重转换与双卡微调](focus_torch/README.md) 收录 main、sample、split 三条计划的可微实现、同段音频 CPU/GPU 对齐数据、8 ms 回归和双卡训练恢复流程。
+
 ## 本机运行
 
 在仓库根目录的 PowerShell 窗口执行：
