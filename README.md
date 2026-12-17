@@ -6,6 +6,8 @@
 
 **12 月更新** · [流式 TSE 新方案及实测](research/增量调研_20261212.md) 收录 Alkove Focus 1、Scicom 10M 和 Agent-10M 的 8 ms 适配、前视验证、CPU 实测、24 人质量对照，以及 CARTSE 对训练计划的启发。
 
+**Focus 1 专项** · [CPU 耗时与自建训练准备](research/Focus1_CPU与训练准备_20261217.md) 包含注册、8 ms 回调、Rust 算子拆解、公开训练资源核查和服务器自检。
+
 ## 本机运行
 
 在仓库根目录的 PowerShell 窗口执行：
